@@ -1,0 +1,15 @@
+Sample: FastAPI Web App Structure
+==================================
+web_app/
+├── main.py
+├── requirements.txt
+├── .env
+├── models/
+│   └── user.py
+├── routes/
+│   ├── auth.py
+│   └── items.py
+├── database/
+│   └── db.py
+└── templates/
+    └── index.html

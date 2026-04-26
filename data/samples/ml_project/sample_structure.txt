@@ -1,0 +1,16 @@
+Sample: ML Project Structure
+==============================
+ml_project/
+├── main.py
+├── requirements.txt
+├── data/
+│   ├── raw/
+│   └── processed/
+├── notebooks/
+│   └── exploration.ipynb
+├── models/
+│   └── train.py
+├── pipelines/
+│   └── preprocess.py
+└── evaluation/
+    └── metrics.py
